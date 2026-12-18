@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#090b0d">
-<meta name="description" content="BEAMG DRIVE — игровой портал о BeamNG.drive: моды, машины, карты, гайды, новости и автомобильные испытания.">
+<meta name="theme-color" content="#e9ece5">
+<meta name="description" content="BEAMG DRIVE — независимый автомобильный портал о BeamNG.drive. Каталог модов, машин, карт, трасс и полезных руководств."><meta name="robots" content="index,follow,max-image-preview:large"><link rel="canonical" href="https://ilnarmingaleev036-dev.github.io/beamg-hub/"><meta property="og:type" content="website"><meta property="og:title" content="BEAMG DRIVE — территория BeamNG.drive"><meta property="og:description" content="Моды, машины, карты и автомобильные эксперименты в мире BeamNG.drive."><meta name="twitter:card" content="summary_large_image">
 <title>BEAMG DRIVE — территория BeamNG.drive</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -56,37 +56,162 @@
 @media(hover:none){
  .button:hover,.card:hover{transform:none;box-shadow:none}
 }
+
+/* BEAMG HUB / automotive editorial direction
+   Distinct from Rust Radar: daylight concrete, acid-lime, motorsport editorial. */
+:root{--bg:#e8ebe4;--panel:#f5f7f0;--panel2:#dce2d6;--line:#cbd2c4;--text:#111710;--muted:#586252;--lime:#c5ff35;--max:1240px}
+html{scroll-padding-top:84px}
+body{background:#e8ebe4;color:#111710;overflow-x:hidden}
+body:before{z-index:-1;background-image:linear-gradient(rgba(18,26,15,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(18,26,15,.045) 1px,transparent 1px),radial-gradient(ellipse at 82% 4%,rgba(197,255,53,.28),transparent 38%);background-size:52px 52px,52px 52px,auto}
+.topline{height:4px;background:linear-gradient(90deg,#c5ff35 0%,#8fbf24 60%,#111710 100%)}
+header{background:rgba(232,235,228,.9);border-bottom:1px solid #11171020;backdrop-filter:blur(16px)}
+.brand-mark{border-radius:8px;background:#111710;color:#c5ff35}
+.brand-name span{color:#69735f}
+.links{color:#394333}
+.links a:hover,.footer-links a:hover{color:#5d8c13}
+.button{background:#c5ff35;color:#111710;border-color:#a6d923;border-radius:999px;box-shadow:0 7px 0 rgba(17,23,16,.09)}
+.button:hover{background:#d5ff70;border-color:#111710;transform:translateY(-2px);box-shadow:0 10px 0 rgba(17,23,16,.08)}
+.button.ghost{background:transparent;color:#111710;border-color:#a8b19f;box-shadow:none}
+.button.ghost:hover{background:#111710;color:#e8ebe4}
+.hero{position:relative;isolation:isolate;min-height:min(930px,calc(100svh - 4px));padding:65px 0 78px;background:linear-gradient(112deg,#e8ebe4 0%,#eef0e9 52%,#dce4d1 100%);overflow:hidden}
+.hero:before{content:"";position:absolute;z-index:-1;right:-8%;top:4%;width:67%;height:88%;border-radius:48% 0 0 48%;background:radial-gradient(ellipse at 55% 48%,rgba(197,255,53,.62),rgba(197,255,53,.16) 38%,transparent 72%);pointer-events:none}
+.hero:after{content:"";position:absolute;z-index:0;left:0;right:0;bottom:0;height:22px;background:repeating-linear-gradient(110deg,transparent 0 20px,#111710 20px 34px,transparent 34px 54px);opacity:.06;pointer-events:none}
+.hero-grid{grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);gap:clamp(28px,5vw,76px);align-items:center;min-height:690px}
+.eyebrow{color:#647052;font-size:10px;font-weight:900;letter-spacing:.18em}
+h1{font-size:clamp(52px,6.6vw,96px);line-height:.96;letter-spacing:-.085em;color:#111710;text-wrap:balance}
+h1 .accent{display:inline-block;color:#111710;background:#c5ff35;padding:.03em .16em .08em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.lead{max-width:530px;color:#4b5545;font-size:clamp(14px,1.2vw,18px);line-height:1.85}
+.hero-actions{gap:13px;flex-wrap:wrap}
+.hero-note{color:#69735f;font-weight:900;letter-spacing:.13em;font-size:9px}
+.pulse{background:#6b9b16;box-shadow:0 0 0 5px #c5ff3544,0 0 20px #9dcf31}
+.visual{position:relative;min-width:0;min-height:clamp(330px,40vw,530px);border:1px solid #111710;border-radius:22px;background:radial-gradient(ellipse at 54% 46%,#34452c 0%,#1a2518 46%,#111710 100%);box-shadow:0 30px 70px rgba(21,33,16,.2);overflow:hidden;isolation:isolate}
+.visual:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(rgba(255,255,255,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.07) 1px,transparent 1px);background-size:36px 36px;mask-image:linear-gradient(130deg,#000,transparent 85%)}
+.visual:after{content:"BEAMNG / VEHICLE LAB";position:absolute;left:24px;bottom:20px;color:#d9e3cb;font:800 9px monospace;letter-spacing:.2em}
+.car-art{position:absolute;width:115%;max-width:none;left:-7%;top:50%;transform:translateY(-45%) scale(1.05);filter:drop-shadow(0 28px 24px rgba(0,0,0,.42))}
+.visual-tag{z-index:2;background:#c5ff35;color:#111710;border:1px solid #111710;border-radius:3px;font:900 9px monospace;letter-spacing:.15em}
+.tag-a{top:22px;left:22px}
+.tag-b{right:22px;bottom:22px;padding:10px 13px}
+.tag-b strong{font:900 18px Unbounded,sans-serif}
+.stats{padding:28px 0 38px;gap:12px}
+.stat{background:#f5f7f0;border:1px solid #cbd2c4;border-radius:8px;box-shadow:0 8px 24px rgba(17,23,16,.045)}
+.stat strong{color:#111710}
+.stat span{color:#66705f}
+.section{background:#e8ebe4;color:#111710}
+.section-head h2,.section h2{color:#111710}
+.section-intro{color:#56604f}
+.accent{color:#688c19}
+.feature{background:#151d13;color:#eef2e7}
+.feature .eyebrow{color:#c5ff35}
+.feature h2,.feature h3{color:#f3f5ed}
+.feature .section-intro,.feature p{color:#b5c0ac}
+.feature-visual{border:1px solid #526148;border-radius:16px;background:radial-gradient(ellipse at 50% 50%,#465c2e,#1b2818 64%,#111710);box-shadow:inset 0 0 70px #c5ff3510}
+.feature-symbol{color:#c5ff35;text-shadow:0 0 36px #c5ff3550}
+.check b{color:#c5ff35}
+.cards{gap:14px}
+.card{background:#f6f8f1;color:#111710;border:1px solid #cbd2c4;border-radius:12px;box-shadow:0 10px 28px rgba(17,23,16,.045);transition:transform .28s,box-shadow .28s,border-color .28s}
+.card:hover{transform:translateY(-7px);border-color:#8eaf45;box-shadow:0 22px 40px rgba(17,23,16,.12)}
+.card-no,.card p{color:#65705c}
+.card-icon{background:#e4edcf;color:#587c17;border-radius:10px}
+.card h3{color:#111710}
+.card-link{color:#527d12;font-weight:900}
+.catalog-tools{background:#f5f7f0;border:1px solid #cbd2c4;border-radius:12px;padding:12px}
+.catalog-search{background:#fff;color:#111710;border:1px solid #cbd2c4;border-radius:8px}
+.filter-btn{background:transparent;color:#46513f;border:1px solid #cbd2c4;border-radius:999px}
+.filter-btn.active,.filter-btn:hover{background:#c5ff35;color:#111710;border-color:#a6d923}
+.step{border-top:1px solid #73816a}
+.step-num{color:#c5ff35}
+.banner{background:#c5ff35;color:#111710;border-radius:18px;border:1px solid #a6d923;box-shadow:0 20px 45px rgba(17,23,16,.1)}
+.banner h2,.banner p{color:#111710}
+.banner .button{background:#111710;color:#c5ff35;border-color:#111710;box-shadow:none}
+.faq details{background:#f5f7f0;border:1px solid #cbd2c4;border-radius:8px;color:#111710}
+.faq summary{color:#111710}
+.faq p{color:#586252}
+footer{background:#151d13;color:#eef2e7;border-top:0}
+footer .brand-name span{color:#c5ff35}
+footer .footer-links{color:#c4cdbd}
+@media(max-width:850px){
+ .hero{padding:45px 0 62px}
+ .hero-grid{grid-template-columns:1fr;gap:28px;min-height:0}
+ .hero-grid>div:first-child{max-width:700px}
+ .visual{min-height:clamp(270px,56vw,420px)}
+ .car-art{width:108%;left:-4%}
+}
+@media(max-width:620px){
+ .wrap{width:calc(100% - 32px)}
+ header{position:sticky}
+ .links{background:#e8ebe4;border-bottom:1px solid #cbd2c4}
+ .links a{color:#263020}
+ .menu-btn{border:1px solid #aeb9a3;border-radius:50%;background:#f5f7f0}
+ .menu-icon,.menu-icon:before,.menu-icon:after{background:#111710}
+ .menu-btn.is-open .menu-icon{background:transparent}
+ .hero{padding:34px 0 42px;min-height:0}
+ .hero-grid{gap:22px}
+ h1{font-size:clamp(43px,12vw,62px);letter-spacing:-.075em}
+ .lead{font-size:13px}
+ .hero-actions{display:grid;grid-template-columns:1fr;gap:10px}
+ .hero-actions .button{width:100%;min-height:50px}
+ .visual{min-height:260px;border-radius:14px}
+ .car-art{width:120%;left:-10%;top:51%}
+ .tag-a{top:13px;left:13px;font-size:7px}
+ .tag-b{right:13px;bottom:13px}
+ .stats{grid-template-columns:repeat(2,minmax(0,1fr));padding:18px 0 25px}
+ .stat{min-width:0}
+ .section{padding:60px 0}
+ .section-head{gap:12px}
+ .section-intro{font-size:13px}
+ .cards{grid-template-columns:1fr}
+ .card{min-height:0;padding:22px}
+ .feature{padding:58px 0}
+ .feature-visual{min-height:210px}
+ .catalog-tools{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .catalog-search{grid-column:1/-1}
+ .filter-btn{min-height:42px}
+ .banner{padding:24px 20px}
+ .banner .button{width:100%}
+ .faq details{padding:16px}
+ footer .footer-inner{gap:18px}
+}
+@media(max-width:360px){
+ .wrap{width:calc(100% - 24px)}
+ h1{font-size:42px}
+ .visual{min-height:230px}
+ .tag-a{font-size:6px;letter-spacing:.1em}
+}
+@media(prefers-reduced-motion:reduce){
+ .visual,.card,.button{transition:none!important}
+ .card:hover,.button:hover{transform:none}
+}
 </style>
 </head>
 <body>
 <div class="topline"></div>
 <header><div class="wrap nav"><a class="brand" href="#home"><span class="brand-mark">B</span><span class="brand-name">BEAMG <span>DRIVE</span></span></a><nav class="links" id="navLinks"><a href="#about">О проекте</a><a href="#catalog">Каталог</a><a href="#start">Начать</a><a href="#faq">FAQ</a></nav><a class="button nav-cta" href="https://www.beamng.com/" target="_blank" rel="noopener noreferrer">Официальный сайт <svg class="icon-arrow small" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 19 19 5M8 5h11v11"/></svg></a><button class="menu-btn" id="menuBtn" type="button" aria-label="Открыть меню" aria-controls="navLinks" aria-expanded="false"><span class="menu-icon" aria-hidden="true"></span></button></div></header>
 <main id="home">
-<section class="hero"><div class="wrap hero-grid"><div class="reveal"><div class="eyebrow">Сообщество BeamNG.drive</div><h1>МИР, ГДЕ<br>НЕТ ПОНЯТИЯ<br><span class="accent">«НЕ БИТЬ»</span></h1><p class="lead">Машины, безумные трассы, моды и эксперименты с физикой. BEAMG DRIVE — место для тех, кто проверяет прочность не словами.</p><div class="hero-actions"><a class="button" href="#catalog">Исследовать сайт <svg class="icon-arrow down" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 5 19 19M9 19h10V9"/></svg></a><a class="button ghost" href="https://www.beamng.com/game/" target="_blank" rel="noopener">Об игре <svg class="icon-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 19 19 5M8 5h11v11"/></svg></a></div><div class="hero-note"><i class="pulse"></i> ТВОЯ ПЕСОЧНИЦА. ТВОИ ПРАВИЛА. ТВОИ АВАРИИ.</div></div>
+<section class="hero"><div class="wrap hero-grid"><div class="reveal"><div class="eyebrow">Сообщество BeamNG.drive</div><h1>МИР, ГДЕ<br>НЕТ ПОНЯТИЯ<br><span class="accent">«НЕ БИТЬ»</span></h1><p class="lead">Машины, безумные трассы, моды и эксперименты с физикой. BEAMG DRIVE — место для тех, кто проверяет прочность не словами.</p><div class="hero-actions"><a class="button" href="#catalog">Исследовать сайт <svg class="icon-arrow down" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 5 19 19M9 19h10V9"/></svg></a><a class="button ghost" href="https://www.beamng.com/game/" target="_blank" rel="noopener noreferrer">Об игре <svg class="icon-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 19 19 5M8 5h11v11"/></svg></a></div><div class="hero-note"><i class="pulse"></i> ТВОЯ ПЕСОЧНИЦА. ТВОИ ПРАВИЛА. ТВОИ АВАРИИ.</div></div>
 <div class="visual reveal"><div class="visual-tag tag-a">PHYSICS / REAL DAMAGE</div><svg class="car-art" viewBox="0 0 700 390" role="img" aria-label="Стилизованный спортивный автомобиль"><defs><linearGradient id="body" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#e4ff8a"/><stop offset=".5" stop-color="#a8d52c"/><stop offset="1" stop-color="#547d16"/></linearGradient><linearGradient id="glass"><stop stop-color="#46564d"/><stop offset="1" stop-color="#101817"/></linearGradient></defs><ellipse cx="350" cy="320" rx="270" ry="25" fill="#000" opacity=".55"/><path d="M92 256l27-48 103-24 77-83q18-17 45-17h119q30 0 51 24l69 81 49 24 12 49-20 27H103z" fill="url(#body)" stroke="#d7ff70" stroke-width="4"/><path d="M245 180l70-76q13-12 33-12h111q20 0 34 17l57 71z" fill="url(#glass)" stroke="#d8ff85" stroke-width="5"/><path d="M350 94l-13 85m104-85 20 85" stroke="#91b82c" stroke-width="5"/><path d="M105 250h495l-17 34H120z" fill="#202820"/><path d="M113 231l57-11-8 25h-57zm470 0l-51-11 9 25h55z" fill="#f3f5df"/><path d="M210 206h290" stroke="#e9ffad" stroke-width="3" opacity=".55"/><circle cx="211" cy="282" r="52" fill="#080b0c" stroke="#5b655b" stroke-width="8"/><circle cx="211" cy="282" r="29" fill="#a9b0a7"/><circle cx="211" cy="282" r="13" fill="#303832"/><circle cx="510" cy="282" r="52" fill="#080b0c" stroke="#5b655b" stroke-width="8"/><circle cx="510" cy="282" r="29" fill="#a9b0a7"/><circle cx="510" cy="282" r="13" fill="#303832"/><path d="M124 257h42m420 0h-43" stroke="#c8ff36" stroke-width="7" stroke-linecap="round"/></svg><div class="visual-tag tag-b"><strong>100%</strong> PURE CHAOS</div></div></div></section>
 <div class="wrap"><div class="stats"><div class="stat"><strong>01</strong><span>Большой мир</span></div><div class="stat"><strong>∞</strong><span>Вариантов аварий</span></div><div class="stat"><strong>100%</strong><span>Свобода действий</span></div><div class="stat"><strong>BEAM</strong><span>Реалистичная физика</span></div></div></div>
 <section class="section" id="about"><div class="wrap"><div class="section-head reveal"><div><div class="eyebrow">Знакомство</div><h2>НЕ ПРОСТО ИГРА.<br><span class="accent">ЦЕЛЫЙ ПОЛИГОН.</span></h2></div><p class="section-intro">BeamNG.drive — автомобильный симулятор с продвинутой физикой мягких тел. Здесь можно тестировать машины, строить сценарии и изучать последствия каждого столкновения.</p></div><div class="feature-grid"><div class="feature-visual reveal"><div class="feature-symbol">B/NG</div></div><div class="reveal"><div class="eyebrow">Почему это интересно</div><h2>КАЖДОЕ<br>СТОЛКНОВЕНИЕ<br><span class="accent">УНИКАЛЬНО.</span></h2><div class="checklist"><div class="check"><b>✳</b><span>Детальная физика повреждений и поведения автомобилей.</span></div><div class="check"><b>✳</b><span>Открытые карты, испытания и свободное исследование.</span></div><div class="check"><b>✳</b><span>Моды, пользовательские машины и новые сценарии.</span></div></div></div></div></div></section>
-<section class="section" id="catalog"><div class="wrap"><div class="section-head reveal"><div><div class="eyebrow">Исследуй возможности</div><h2>ТВОЯ СЛЕДУЮЩАЯ<br><span class="accent">АВАРИЯ ЖДЁТ.</span></h2></div><p class="section-intro">Главные направления BeamNG.drive. Выбирай интересное и переходи к полезным материалам.</p></div><div class="catalog-tools reveal"><input class="catalog-search" id="catalogSearch" type="search" placeholder="Найти моды, карты, машины..." aria-label="Поиск по каталогу"><button class="filter-btn active" data-filter="all">ВСЁ</button><button class="filter-btn" data-filter="mods">МОДЫ</button><button class="filter-btn" data-filter="maps">КАРТЫ</button><button class="filter-btn" data-filter="learn">ГАЙДЫ</button></div><div class="cards" id="catalogCards">
-<a class="card reveal" data-category="mods" data-search="моды машины ресурсы автомобили" href="https://www.beamng.com/resources/" target="_blank" rel="noopener"><span class="card-no">01</span><div class="card-icon"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M5 29h4l4-11h20l7 11h3v8H5z"/><path d="M14 18l4-7h12l5 7M12 37a4 4 0 1 0 8 0m8 0a4 4 0 1 0 8 0"/></svg></div><h3>МОДЫ И МАШИНЫ</h3><p>Новые автомобили, детали, конфигурации и пользовательские разработки.</p><span class="card-link">ОТКРЫТЬ РЕСУРСЫ <svg class="icon-arrow small" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 19 19 5M8 5h11v11"/></svg></span></a>
-<a class="card reveal" data-category="maps" data-search="карты трассы дороги города полигоны" href="https://www.beamng.com/resources/" target="_blank" rel="noopener"><span class="card-no">02</span><div class="card-icon"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M7 36 18 12l8 13 5-8 10 19z"/><path d="m18 12 4 8m-4 0 6-1"/></svg></div><h3>КАРТЫ И ТРАССЫ</h3><p>Горные дороги, города, полигоны и места для автомобильных экспериментов.</p><span class="card-link">ИСКАТЬ КАРТЫ <svg class="icon-arrow small" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 19 19 5M8 5h11v11"/></svg></span></a>
-<a class="card reveal" data-category="learn" data-search="физика игра обучение возможности" href="https://www.beamng.com/game/" target="_blank" rel="noopener"><span class="card-no">03</span><div class="card-icon"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M20 5h8l2 7 6 3 6-2 4 7-5 5v7l5 5-4 7-7-2-6 3-2 7h-8l-2-7-6-3-6 2-4-7 5-5v-7l-5-5 4-7 7 2 6-3z" transform="translate(0 -3) scale(.92)"/><circle cx="24" cy="24" r="7"/></svg></div><h3>ФИЗИКА И ИГРА</h3><p>Узнай больше о симуляции, режимах, возможностях и обновлениях игры.</p><span class="card-link">УЗНАТЬ БОЛЬШЕ <svg class="icon-arrow small" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 19 19 5M8 5h11v11"/></svg></span></a>
-<a class="card reveal" data-category="learn" data-search="руководство помощь новичкам настройка" href="https://documentation.beamng.com/" target="_blank" rel="noopener"><span class="card-no">04</span><div class="card-icon"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M12 5h17l8 8v30H12z"/><path d="M29 5v9h8M18 23h13M18 29h13M18 35h9"/></svg></div><h3>БАЗА ЗНАНИЙ</h3><p>Официальная документация, настройки, инструменты и ответы на технические вопросы.</p><span class="card-link">ЧИТАТЬ ДОКУМЕНТАЦИЮ <svg class="icon-arrow small" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 19 19 5M8 5h11v11"/></svg></span></a>
-<a class="card reveal" data-category="mods" data-search="сообщество форум обсуждения" href="https://www.beamng.com/forums/" target="_blank" rel="noopener"><span class="card-no">05</span><div class="card-icon"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 8h36v25H22l-9 8v-8H6z"/><path d="M14 18h20M14 25h13"/></svg></div><h3>СООБЩЕСТВО</h3><p>Обсуждения, пользовательские проекты, советы и темы от игроков.</p><span class="card-link">ОТКРЫТЬ ФОРУМ <svg class="icon-arrow small" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 19 19 5M8 5h11v11"/></svg></span></a>
-<a class="card reveal" data-category="learn" data-search="обновления новости разработчики" href="https://www.beamng.com/game/" target="_blank" rel="noopener"><span class="card-no">06</span><div class="card-icon"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="m27 3-18 25h12l-2 17 20-27H26z"/></svg></div><h3>ОБ ИГРЕ</h3><p>Возможности симулятора, информация о разработке и официальные материалы.</p><span class="card-link">ПОДРОБНЕЕ <svg class="icon-arrow small" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 19 19 5M8 5h11v11"/></svg></span></a>
+<section class="section" id="catalog"><div class="wrap"><div class="section-head reveal"><div><div class="eyebrow">Исследуй возможности</div><h2>ТВОЯ СЛЕДУЮЩАЯ<br><span class="accent">АВАРИЯ ЖДЁТ.</span></h2></div><p class="section-intro">Главные направления BeamNG.drive. Выбирай интересное и переходи к полезным материалам.</p></div><div class="catalog-tools reveal"><input class="catalog-search" id="catalogSearch" type="search" placeholder="Найти моды, карты, машины..." aria-label="Поиск по каталогу"><button class="filter-btn active" data-filter="all" aria-pressed="true">ВСЁ</button><button class="filter-btn" data-filter="mods" aria-pressed="false">МОДЫ</button><button class="filter-btn" data-filter="maps" aria-pressed="false">КАРТЫ</button><button class="filter-btn" data-filter="learn" aria-pressed="false">ГАЙДЫ</button></div><div class="cards" id="catalogCards">
+<a class="card reveal" data-category="mods" data-search="моды машины ресурсы автомобили" href="https://www.beamng.com/resources/" target="_blank" rel="noopener noreferrer"><span class="card-no">01</span><div class="card-icon"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M5 29h4l4-11h20l7 11h3v8H5z"/><path d="M14 18l4-7h12l5 7M12 37a4 4 0 1 0 8 0m8 0a4 4 0 1 0 8 0"/></svg></div><h3>МОДЫ И МАШИНЫ</h3><p>Новые автомобили, детали, конфигурации и пользовательские разработки.</p><span class="card-link">ОТКРЫТЬ РЕСУРСЫ <svg class="icon-arrow small" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 19 19 5M8 5h11v11"/></svg></span></a>
+<a class="card reveal" data-category="maps" data-search="карты трассы дороги города полигоны" href="https://www.beamng.com/resources/categories/terrains-levels-maps.9/" target="_blank" rel="noopener noreferrer"><span class="card-no">02</span><div class="card-icon"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M7 36 18 12l8 13 5-8 10 19z"/><path d="m18 12 4 8m-4 0 6-1"/></svg></div><h3>КАРТЫ И ТРАССЫ</h3><p>Горные дороги, города, полигоны и места для автомобильных экспериментов.</p><span class="card-link">ИСКАТЬ КАРТЫ <svg class="icon-arrow small" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 19 19 5M8 5h11v11"/></svg></span></a>
+<a class="card reveal" data-category="learn" data-search="физика игра обучение возможности" href="https://www.beamng.com/game/" target="_blank" rel="noopener noreferrer"><span class="card-no">03</span><div class="card-icon"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M20 5h8l2 7 6 3 6-2 4 7-5 5v7l5 5-4 7-7-2-6 3-2 7h-8l-2-7-6-3-6 2-4-7 5-5v-7l-5-5 4-7 7 2 6-3z" transform="translate(0 -3) scale(.92)"/><circle cx="24" cy="24" r="7"/></svg></div><h3>ФИЗИКА И ИГРА</h3><p>Узнай больше о симуляции, режимах, возможностях и обновлениях игры.</p><span class="card-link">УЗНАТЬ БОЛЬШЕ <svg class="icon-arrow small" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 19 19 5M8 5h11v11"/></svg></span></a>
+<a class="card reveal" data-category="learn" data-search="руководство помощь новичкам настройка" href="https://documentation.beamng.com/" target="_blank" rel="noopener noreferrer"><span class="card-no">04</span><div class="card-icon"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M12 5h17l8 8v30H12z"/><path d="M29 5v9h8M18 23h13M18 29h13M18 35h9"/></svg></div><h3>БАЗА ЗНАНИЙ</h3><p>Официальная документация, настройки, инструменты и ответы на технические вопросы.</p><span class="card-link">ЧИТАТЬ ДОКУМЕНТАЦИЮ <svg class="icon-arrow small" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 19 19 5M8 5h11v11"/></svg></span></a>
+<a class="card reveal" data-category="mods" data-search="сообщество форум обсуждения" href="https://www.beamng.com/forums/" target="_blank" rel="noopener noreferrer"><span class="card-no">05</span><div class="card-icon"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 8h36v25H22l-9 8v-8H6z"/><path d="M14 18h20M14 25h13"/></svg></div><h3>СООБЩЕСТВО</h3><p>Обсуждения, пользовательские проекты, советы и темы от игроков.</p><span class="card-link">ОТКРЫТЬ ФОРУМ <svg class="icon-arrow small" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 19 19 5M8 5h11v11"/></svg></span></a>
+<a class="card reveal" data-category="learn" data-search="обновления новости разработчики" href="https://www.beamng.com/game/" target="_blank" rel="noopener noreferrer"><span class="card-no">06</span><div class="card-icon"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="m27 3-18 25h12l-2 17 20-27H26z"/></svg></div><h3>ОБ ИГРЕ</h3><p>Возможности симулятора, информация о разработке и официальные материалы.</p><span class="card-link">ПОДРОБНЕЕ <svg class="icon-arrow small" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 19 19 5M8 5h11v11"/></svg></span></a>
 </div><div class="empty-state" id="catalogEmpty">Ничего не найдено. Попробуй другой запрос.</div></div></section>
 <section class="feature" id="start"><div class="wrap"><div class="section-head reveal"><div><div class="eyebrow">Быстрый старт</div><h2>ТРИ ШАГА ДО<br><span class="accent">ПЕРВОГО ЗАЕЗДА.</span></h2></div></div><div class="steps"><div class="step reveal"><div class="step-num">01</div><h3>УСТАНОВИ ИГРУ</h3><p>Перейди на официальный сайт BeamNG.drive и узнай о доступных вариантах покупки.</p></div><div class="step reveal"><div class="step-num">02</div><h3>ВЫБЕРИ СЦЕНАРИЙ</h3><p>Начни со свободного режима, испытаний или изучения доступных карт.</p></div><div class="step reveal"><div class="step-num">03</div><h3>ЭКСПЕРИМЕНТИРУЙ</h3><p>Пробуй разные машины, настройки и модификации. Здесь можно почти всё.</p></div></div></div></section>
-<section class="section"><div class="wrap"><div class="banner reveal"><div><h2>ГОТОВ К ПЕРВОМУ УДАРУ?</h2><p>Официальная информация, новости и материалы BeamNG.drive.</p></div><a class="button" href="https://www.beamng.com/" target="_blank" rel="noopener">НА САЙТ BEAMNG <svg class="icon-arrow small" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 19 19 5M8 5h11v11"/></svg></a></div></div></section>
+<section class="section"><div class="wrap"><div class="banner reveal"><div><h2>ГОТОВ К ПЕРВОМУ УДАРУ?</h2><p>Официальная информация, новости и материалы BeamNG.drive.</p></div><a class="button" href="https://www.beamng.com/" target="_blank" rel="noopener noreferrer">НА САЙТ BEAMNG <svg class="icon-arrow small" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 19 19 5M8 5h11v11"/></svg></a></div></div></section>
 <section class="section" id="faq"><div class="wrap"><div class="section-head reveal"><div><div class="eyebrow">Коротко о главном</div><h2>ЧАСТЫЕ <span class="accent">ВОПРОСЫ.</span></h2></div></div><div class="faq reveal"><details><summary>Что такое BEAMG DRIVE?</summary><p>BEAMG DRIVE — фанатский сайт о BeamNG.drive. Он помогает ориентироваться в возможностях игры и находить полезные ресурсы.</p></details><details><summary>BEAMG DRIVE является официальным сайтом игры?</summary><p>Нет. Это независимый фанатский проект, не связанный с разработчиками BeamNG GmbH.</p></details><details><summary>Где скачивать моды?</summary><p>Начинай с официального раздела ресурсов BeamNG. Проверяй авторов, описание и комментарии перед установкой файлов.</p></details><details><summary>Где купить BeamNG.drive?</summary><p>Проверяй актуальные варианты покупки и системные требования на официальном сайте игры.</p></details></div></div></section>
 </main>
-<footer><div class="wrap footer-inner"><a class="brand" href="#home"><span class="brand-mark">B</span><span class="brand-name">BEAMG <span>DRIVE</span></span></a><span>© 2026 BEAMG DRIVE. Неофициальный фанатский проект.</span><div class="footer-links"><a href="#about">О проекте</a><a href="#catalog">Каталог</a><a href="https://www.beamng.com/" target="_blank" rel="noopener">BeamNG <svg class="icon-arrow small" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 19 19 5M8 5h11v11"/></svg></a></div></div></footer>
+<footer><div class="wrap footer-inner"><a class="brand" href="#home"><span class="brand-mark">B</span><span class="brand-name">BEAMG <span>DRIVE</span></span></a><span>© 2026 BEAMG DRIVE. Неофициальный фанатский проект.</span><div class="footer-links"><a href="#about">О проекте</a><a href="#catalog">Каталог</a><a href="https://www.beamng.com/" target="_blank" rel="noopener noreferrer">BeamNG <svg class="icon-arrow small" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 19 19 5M8 5h11v11"/></svg></a></div></div></footer>
 <script>
 const menu=document.getElementById('menuBtn'),nav=document.getElementById('navLinks');
 menu.addEventListener('click',()=>{const opened=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(opened));menu.classList.toggle('is-open',opened);menu.setAttribute('aria-label',opened?'Закрыть меню':'Открыть меню')});
 const searchInput=document.getElementById('catalogSearch'),filterButtons=document.querySelectorAll('.filter-btn'),catalogCards=[...document.querySelectorAll('#catalogCards .card')],emptyState=document.getElementById('catalogEmpty');
 let activeFilter='all';
 function filterCatalog(){const q=(searchInput?.value||'').trim().toLowerCase();let shown=0;catalogCards.forEach(card=>{const matchFilter=activeFilter==='all'||card.dataset.category===activeFilter;const matchText=(card.dataset.search+' '+card.innerText).toLowerCase().includes(q);const visible=matchFilter&&matchText;card.hidden=!visible;if(visible)shown++});emptyState.classList.toggle('show',shown===0)}
-searchInput?.addEventListener('input',filterCatalog);filterButtons.forEach(btn=>btn.addEventListener('click',()=>{activeFilter=btn.dataset.filter;filterButtons.forEach(b=>b.classList.toggle('active',b===btn));filterCatalog()}));
-nav.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.classList.remove('is-open');menu.setAttribute('aria-label','Открыть меню')}));
+searchInput?.addEventListener('input',filterCatalog);filterButtons.forEach(btn=>btn.addEventListener('click',()=>{activeFilter=btn.dataset.filter;filterButtons.forEach(b=>{b.classList.toggle('active',b===btn);b.setAttribute('aria-pressed',String(b===btn))});filterCatalog()}));
+nav.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.classList.remove('is-open');menu.setAttribute('aria-label','Открыть меню')}));document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('open')){nav.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.classList.remove('is-open');menu.setAttribute('aria-label','Открыть меню');menu.focus()}});document.addEventListener('click',e=>{if(!nav.contains(e.target)&&!menu.contains(e.target)){nav.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.classList.remove('is-open');menu.setAttribute('aria-label','Открыть меню')}});
 const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target)}}),{threshold:.12});
 document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
 </script>
