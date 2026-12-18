@@ -1,0 +1,29 @@
+name: Validate BeamG Hub
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Check inline JavaScript, IDs and anchors
+        run: |
+          node <<'NODE'
+          const fs = require('node:fs');
+          const html = fs.readFileSync('index.html', 'utf8');
+          for (const [, script] of html.matchAll(/<script>([\s\S]*?)<\/script>/g)) new Function(script);
+          const ids = [...html.matchAll(/\bid="([^"]+)"/g)].map(m => m[1]);
+          if (new Set(ids).size !== ids.length) throw new Error('Duplicate HTML id');
+          for (const [, href] of html.matchAll(/href="#([^"]+)"/g)) {
+            if (!ids.includes(href)) throw new Error('Broken anchor: #' + href);
+          }
+          console.log('Inline scripts, IDs and anchors OK');
+          NODE
