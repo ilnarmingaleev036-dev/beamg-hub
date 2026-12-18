@@ -181,6 +181,13 @@ footer .footer-links{color:#c4cdbd}
  .visual,.card,.button{transition:none!important}
  .card:hover,.button:hover{transform:none}
 }
+
+/* Fix: keep the vehicle illustration inside the hero frame at every breakpoint. */
+.visual{min-width:0;overflow:hidden}
+.car-art{width:100%;max-width:100%;left:0;right:0;top:50%;transform:translateY(-50%);object-fit:contain}
+@media(max-width:850px){.car-art{width:100%;max-width:100%;left:0;top:50%;transform:translateY(-50%)}}
+@media(max-width:620px){.visual{width:100%;min-height:250px}.car-art{width:100%;max-width:100%;left:0;top:50%;transform:translateY(-50%)}}
+
 </style>
 </head>
 <body>
